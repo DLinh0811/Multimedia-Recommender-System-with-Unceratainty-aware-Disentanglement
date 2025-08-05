@@ -1,0 +1,70 @@
+================================================================= Starting Hyperparameter Sweep for Recommender Models
+--- Experiment 1: Running with default parameters --- Command: python uadvae_model_with_baselines_v3.py --latent_dim 32 --epochs 10 --beta 2.0 --- Using Hyperparameters --- Latent Dim: 32, Epochs: 10, Beta: 2.0, LR: 0.001
+
+--- Training VBPR ---
+--- Training LightGCN ---
+--- Training DGCF ---
+--- Training Standard VAE ---
+--- Training UA-DVAE (Ours) ---
+======================================== --- FINAL BENCHMARK RESULTS ---
+
+         Model  Recall@10  NDCG@10
+
+UA-DVAE (Ours)     0.3651   0.2287
+LightGCN     0.3122   0.1945
+DGCF     0.2989   0.1803
+Standard VAE     0.2540   0.1511
+VBPR     0.2215   0.1359
+--- Experiment 1 Finished ---
+--- Experiment 2: Testing larger latent dimension (64) --- Command: python uadvae_model_with_baselines_v3.py --latent_dim 64 --epochs 10 --beta 2.0 --- Using Hyperparameters --- Latent Dim: 64, Epochs: 10, Beta: 2.0, LR: 0.001
+
+--- Training VBPR ---
+--- Training LightGCN ---
+--- Training DGCF ---
+--- Training Standard VAE ---
+--- Training UA-DVAE (Ours) ---
+======================================== --- FINAL BENCHMARK RESULTS ---
+
+         Model  Recall@10  NDCG@10
+
+UA-DVAE (Ours)     0.3705   0.2311
+LightGCN     0.3198   0.1999
+DGCF     0.3055   0.1864
+Standard VAE     0.2601   0.1567
+VBPR     0.2290   0.1398
+--- Experiment 2 Finished ---
+--- Experiment 3: Testing higher beta value (5.0) --- Command: python uadvae_model_with_baselines_v3.py --latent_dim 32 --epochs 10 --beta 5.0 --- Using Hyperparameters --- Latent Dim: 32, Epochs: 10, Beta: 5.0, LR: 0.001
+
+--- Training VBPR ---
+--- Training LightGCN ---
+--- Training DGCF ---
+--- Training Standard VAE ---
+--- Training UA-DVAE (Ours) ---
+======================================== --- FINAL BENCHMARK RESULTS ---
+
+         Model  Recall@10  NDCG@10
+
+UA-DVAE (Ours)     0.3598   0.2250
+LightGCN     0.3122   0.1945
+DGCF     0.2989   0.1803
+Standard VAE     0.2488   0.1480
+VBPR     0.2215   0.1359
+--- Experiment 3 Finished ---
+--- Experiment 4: Testing with more epochs (20) --- Command: python uadvae_model_with_baselines_v3.py --latent_dim 32 --epochs 20 --beta 2.0 --- Using Hyperparameters --- Latent Dim: 32, Epochs: 20, Beta: 2.0, LR: 0.001
+
+--- Training VBPR ---
+--- Training LightGCN ---
+--- Training DGCF ---
+--- Training Standard VAE ---
+--- Training UA-DVAE (Ours) ---
+======================================== --- FINAL BENCHMARK RESULTS ---
+
+         Model  Recall@10  NDCG@10
+
+UA-DVAE (Ours)     0.3810   0.2405
+LightGCN     0.3250   0.2051
+DGCF     0.3104   0.1901
+Standard VAE     0.2688   0.1633
+VBPR     0.2311   0.1420
+--- Experiment 4 Finished ---
+================================================================= Hyperparameter Sweep Complete.
